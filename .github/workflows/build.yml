@@ -1,4 +1,4 @@
-name: Build ArtisanKRNL
+name: Build LucaszTheKeRNeL
 
 on:
   workflow_dispatch:
